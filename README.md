@@ -18,7 +18,7 @@ Learning new tools, software, libraries etc. are always exciting adventure for m
 
 #### 🚀 Open Source
 ---
-⛏️ [FunnyGuilds](https://github.com/FunnyGuilds/FunnyGuilds) - long-term maintainer of a ~2.4k★ Minecraft guild platform <br>
+⛏️ [FunnyGuilds](https://github.com/FunnyGuilds/FunnyGuilds) - long-term maintainer of a popular Minecraft guild platform <br>
 🧩 [Mythic-Projects](https://github.com/Mythic-Projects) - my org: [Titanium](https://github.com/Mythic-Projects/Titanium), [MythicSaga](https://github.com/Mythic-Projects/MythicSaga), [YetAnotherMessagesLibrary](https://github.com/Mythic-Projects/YetAnotherMessagesLibrary) <br>
 🔩 [dependency-injector](https://github.com/FunnyGuilds/dependency-injector) - largest contributor: JMH benchmarks, thread-safety, Maven→Gradle <br>
 ✨ [FunnySkAddon](https://github.com/FunnyGuilds/FunnySkAddon) - original author, Kotlin-first Skript integration

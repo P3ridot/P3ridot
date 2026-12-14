@@ -1,0 +1,18 @@
+{
+  "domain": "peri.dev",
+  "name": "Piotr Karnak",
+  "role": "Java Software Engineer",
+  "tagline": "Java & Kotlin Developer",
+  "location": "Gdańsk, Poland",
+  "skills": [
+    { "icon": "network", "label": "Distributed Systems" },
+    { "icon": "database", "label": "JVM Backends" },
+    { "icon": "code", "label": "Open-Source Maintainer" }
+  ],
+  "footerBadges": [
+    { "icon": "mail", "label": "contact@peri.dev" },
+    { "icon": "github", "label": "github.com/P3ridot" },
+    { "icon": "linkedin", "label": "linkedin.com/in/piotr-karnak" }
+  ],
+  "photoPath": "../../resources/source_avatar.jpg"
+}

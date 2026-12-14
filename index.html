@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piotr Karnak - Java Software Engineer | peri.dev</title>
+  <meta name="description" content="Piotr Karnak - Java Software Engineer from Gdańsk, Poland. Java, Kotlin, distributed systems, Minecraft server ecosystem, open-source maintainer of FunnyGuilds. Find me at peri.dev, GitHub and LinkedIn.">
+  <meta name="author" content="Piotr Karnak">
+  <link rel="canonical" href="https://peri.dev/">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Piotr Karnak">
+  <meta property="og:description" content="Java Software Engineer - peri.dev">
+  <meta property="og:url" content="https://peri.dev/">
+  <meta property="og:site_name" content="peri.dev">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/28200355?v=4">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Piotr Karnak">
+  <meta name="twitter:description" content="Java Software Engineer - peri.dev">
+  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/28200355?v=4">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3Ep%3C/text%3E%3C/svg%3E">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Piotr Karnak",
+    "url": "https://peri.dev/",
+    "email": "mailto:contact@peri.dev",
+    "jobTitle": "Java Software Engineer",
+    "image": "https://avatars.githubusercontent.com/u/28200355?v=4",
+    "address": { "@type": "PostalAddress", "addressLocality": "Gdańsk", "addressCountry": "PL" },
+    "sameAs": [
+      "https://github.com/P3ridot",
+      "https://linkedin.com/in/piotr-karnak"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --accent: #2563eb;
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --chip: #eef2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #161a20;
+        --text: #e6e8eb;
+        --muted: #9aa1ab;
+        --border: #262c34;
+        --chip: #1d232b;
+      }
+    }
+    * { margin: 0; box-sizing: border-box; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.5rem;
+    }
+    main { max-width: 42rem; width: 100%; }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.9rem;
+    }
+    .contact-row a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .contact-row a:hover { border-color: var(--accent); color: var(--accent); }
+    .contact-row svg { width: 1.05em; height: 1.05em; fill: currentColor; }
+    img.avatar {
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+      border: 3px solid var(--border);
+    }
+    h1 {
+      font-size: clamp(1.9rem, 5.5vw, 2.8rem);
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .headline { color: var(--muted); font-weight: 500; margin-top: 0.15rem; }
+    .blurb { margin-top: 1.5rem; line-height: 1.65; color: var(--muted); }
+    .blurb strong { color: var(--text); font-weight: 600; }
+    .blurb a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    .section-title {
+      margin-top: 2.25rem;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .chips { margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .chip {
+      background: var(--chip);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.3rem 0.8rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .projects { margin-top: 0.75rem; display: grid; gap: 0.75rem; }
+    .project {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+    }
+    .project a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .project p { margin-top: 0.35rem; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+
+    .links { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .links a:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .links svg { width: 1.15em; height: 1.15em; fill: currentColor; }
+    footer { margin-top: 2.5rem; font-size: 0.8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/28200355?v=4" alt="Piotr Karnak" width="128" height="128">
+      <div>
+        <h1>Piotr Karnak</h1>
+        <p class="headline">Java Software Engineer &middot; Gdańsk, Poland</p>
+        <nav class="contact-row">
+          <a href="mailto:contact@peri.dev">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 5-8-5V6l8 5 8-5v2.24z"/></svg>
+            contact@peri.dev
+          </a>
+          <a href="https://github.com/P3ridot" rel="me noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.1-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 5 18.3 5.3 18.3 5.3c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.7-2.9 5.7-5.6 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/piotr-karnak" rel="me noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19a.66.66 0 0 0 0 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+            LinkedIn
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <p class="blurb">
+      Software engineer focused on <strong>Java and Kotlin</strong>, latency-sensitive
+      systems and distributed application infrastructure. Long-term open-source
+      maintainer of <a href="https://github.com/FunnyGuilds" rel="me">FunnyGuilds</a>
+      and founder of the
+      <a href="https://github.com/Mythic-Projects" rel="me">Mythic-Projects</a> organization.
+    </p>
+
+    <p class="section-title">Focus areas</p>
+    <div class="chips">
+      <span class="chip">Java 8-25</span>
+      <span class="chip">Kotlin</span>
+      <span class="chip">Spring Boot 3</span>
+      <span class="chip">SQL / PostgreSQL</span>
+      <span class="chip">Redis</span>
+      <span class="chip">Kafka</span>
+      <span class="chip">Gradle</span>
+      <span class="chip">Distributed systems</span>
+      <span class="chip">Open-source</span>
+    </div>
+
+    <p class="section-title">Projects</p>
+    <div class="projects">
+      <div class="project">
+        <a href="https://github.com/FunnyGuilds/FunnyGuilds" rel="noopener">FunnyGuilds</a>
+        <p>Multi-module Java/Kotlin Minecraft guild platform maintained since 2021: code review, releases, NMS version adapters, Testcontainers-backed integration tests.</p>
+      </div>
+      <div class="project">
+        <a href="https://github.com/FunnyGuilds/FunnySkAddon" rel="noopener">FunnySkAddon</a>
+        <p>Kotlin-first integration for FunnyGuilds and Skript; led the Java&rarr;Kotlin port and major upstream API migrations.</p>
+      </div>
+      <div class="project">
+        <a href="https://github.com/FunnyGuilds/dependency-injector" rel="noopener">dependency-injector</a>
+        <p>Open-source DI framework: lifecycle APIs, thread-safety fixes with JMH benchmarks in CI, Maven&rarr;Gradle migration.</p>
+      </div>
+      <div class="project">
+        <a href="https://github.com/Mythic-Projects/MythicSaga" rel="noopener">MythicSaga</a>
+        <p>Saga pattern library for distributed workflows: transactional compensation, LIFO rollback, structured error propagation.</p>
+      </div>
+      <div class="project">
+        <a href="https://github.com/Mythic-Projects/YetAnotherMessagesLibrary" rel="noopener">YetAnotherMessagesLibrary</a>
+        <p>Modular Adventure-based messaging library for Bukkit and Velocity with a fluent dispatch API, CI and Maven publishing.</p>
+      </div>
+      <div class="project">
+        <a href="https://github.com/Mythic-Projects/Titanium" rel="noopener">Titanium</a>
+        <p>Paper fork focused on performance, exploit fixes and better configuration for server administrators; ~250 patches with per-patch provenance.</p>
+      </div>
+    </div>
+
+    <footer>peri.dev</footer>
+  </main>
+</body>
+</html>

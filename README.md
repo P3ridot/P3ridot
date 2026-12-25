@@ -27,6 +27,6 @@ Learning new tools, software, libraries etc. are always exciting adventure for m
 ---
 🌍 [peri.dev](https://peri.dev) <br>
 👨‍💼 [LinkedIn](https://www.linkedin.com/in/piotr-karnak) <br>
-📈 [CodersRank Profile](https://profile.codersrank.io/user/p3ridot/) <br>
+🧮 [KALK-MP](http://www.kalk-mp.pl/) <br>
 📧 Mail - [contact@peri.dev](mailto:contact@peri.dev) <br>
 ✨ Discord - p3ridot <br>
